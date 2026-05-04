@@ -1,10 +1,10 @@
-# flutter_application_1
+# Pokedex by Al Baroqah - 9B Class 
 
 A new Flutter project.
 
 ## Getting Started
 
-This project is a starting point for a Flutter application.
+This is an application that can show up to you about all information of pokemon, in here you just search any pokemon that you want to know more about them
 
 A few resources to get you started if this is your first Flutter project:
 
